@@ -1,0 +1,172 @@
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f8fb;
+    color: #333;
+  }
+  .container {
+    max-width: 80%;
+    margin: 30px auto;
+    background-color: #fff;
+    box-shadow: 0 12px 24px rgb(0 0 0 / 0.10);
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  /* Sección izquierda */
+  .sidebar {
+    background-color: #f1f1f1;
+    padding-bottom: 40px;
+  }
+  .header-left {
+    background-color: #c5c3c1;
+    padding: 25px 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    /*filter: grayscale(100%);*/ /*Capa transparente sobre la imagen*/
+    border: 3px solid #e7e7e7;
+  }
+  .name-title {
+    color: #484848;
+  }
+  .name-title h1 {
+    font-weight: 900;
+    font-size: 1.8rem;
+    margin: 0;
+    line-height: 1.1;
+  }
+  .name-title p {
+    margin-top: 6px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    color: #555;
+  }
+
+  /* Sidebar */
+  .sidebar-content {
+    padding: 25px 30px 0 30px;
+  }
+  .section {
+    margin-bottom: 26px;
+  }
+  .section h2 {
+    font-weight: 700;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 6px;
+    border-bottom: 2.5px solid #3d3d3d;
+    padding-bottom: 3px;
+    color: #222;
+  }
+
+  /* Contacto */
+  .contact-item {
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+    /*margin-bottom: 14px;*/
+    color: #333;
+  }
+  .contact-item svg {
+    width: 18px;
+    height: 18px;
+    stroke: #777;
+    stroke-width: 1.5;
+    margin-right: 10px;
+    flex-shrink: 0;
+  }
+  .contact-item a {
+    color: #333;
+    text-decoration: none;
+    word-break: break-word;
+  }
+  .contact-item a:hover {
+    text-decoration: underline;
+  }
+
+  /* Lista en el sidebar */
+  ul {
+    margin: 0;
+    padding-left: 18px;
+    color: #444;
+    font-size: 0.92rem;
+    line-height: 1.5;
+  }
+  ul li {
+    margin-bottom: 8px;
+  }
+
+  /* Sección de la derecha */
+  .main-content {
+    padding: 25px 35px 40px 35px;
+  }
+  .main-section {
+    margin-bottom: 30px;
+  }
+  .main-section h2 {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #222;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    border-bottom: 2.5px solid #3d3d3d;
+    padding-bottom: 4px;
+  }
+  .main-section p {
+    font-size: 0.92rem;
+    line-height: 1.6;
+    margin-bottom: 14px;
+    color: #444;
+  }
+
+  /* Experiencia laboral */
+  .experience-item {
+    margin-bottom: 20px;
+  }
+  .experience-item > ul {
+    padding-left: 16px;
+    margin: 8px 0 6px 0;
+  }
+  .experience-item strong {
+    display: block;
+    margin-top: 6px;
+    color: #333;
+  }
+  .experience-job {
+    font-style: italic;
+    font-size: 0.875rem;
+    color: #666;
+    margin-top: 2px;
+  }
+
+  /* Ajustes Responsive */
+  @media (max-width: 720px) {
+    .container {
+      display: block;
+      max-width: 420px;
+    }
+    .sidebar {
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+    .main-content {
+      padding: 20px 20px 40px 20px;
+    }
+    .header-left {
+      justify-content: start;
+    }
+  }
